@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-11-22 11:44
+! Last modified: 2026-11-23 13:20
 ! Expires: 1 day
-! Entries: 344
+! Entries: 343
 
 ||aerzteregistrat.de^
 ||aio-vita.com^
@@ -248,7 +248,6 @@
 ||pbici.com^
 ||pellet-werk.com^
 ||pelletkontor.de^
-||pelletpoint77gmbh.de^
 ||pellets-anhanger-premium.de^
 ||pepestiershop.com^
 ||peptide-shop.org^
