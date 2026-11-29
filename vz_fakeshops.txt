@@ -2,14 +2,15 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-11-28 12:03
+! Last modified: 2026-11-29 12:16
 ! Expires: 1 day
-! Entries: 348
+! Entries: 349
 
 ||aio-vita.com^
 ||albuni-24.de^
 ||allergocover.care^
 ||ancientcoinjournal.com^
+||anhaengerliebe.de^
 ||arueci.com^
 ||ascherslebener-holzhandel.de^
 ||auktionshaus-reichmann.de^
