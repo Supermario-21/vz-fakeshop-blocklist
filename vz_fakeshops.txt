@@ -2,23 +2,20 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-11-29 12:16
+! Last modified: 2026-11-30 14:05
 ! Expires: 1 day
-! Entries: 349
+! Entries: 311
 
 ||aio-vita.com^
 ||albuni-24.de^
 ||allergocover.care^
 ||ancientcoinjournal.com^
-||anhaengerliebe.de^
 ||arueci.com^
-||ascherslebener-holzhandel.de^
 ||auktionshaus-reichmann.de^
 ||auraverely.com^
 ||avelofahrrad.de^
 ||aznshdxc.shop^
 ||b-chauffage.de^
-||bauer-brennstoffe.com^
 ||bauhauuss.de^
 ||beliebteapotheken.com^
 ||bellaro-store.de^
@@ -33,12 +30,8 @@
 ||biokontor.shop^
 ||boatpumpzone.com^
 ||bonprixmode.com^
-||borde-brennholzpaulusgmbh.com^
-||boxtrail.de^
-||brennholz-hans.de^
 ||brennholz-kammer.de^
 ||brennholzangebot.com^
-||brennholzbredemeier.com^
 ||brennholzhandelgerhold.com^
 ||brennholzmuscheid.com^
 ||brennholzprofipretzl.de^
@@ -46,7 +39,6 @@
 ||brennholztuehandel.de^
 ||brennholzullrich.com^
 ||brennstoffe-kappus.com^
-||brennstoffemokstat.shop^
 ||brettspielmeister.shop^
 ||btrgservices.com^
 ||bubelles.com^
@@ -68,9 +60,7 @@
 ||cravhaus.myshopify.com^
 ||daily-outfit.de^
 ||dankers-containers.de^
-||datenfin.de^
 ||de-leipzig.de^
-||de.novintra.shop^
 ||de.plantiter.shop^
 ||delphios.shop^
 ||delvaxor.shop^
@@ -79,7 +69,6 @@
 ||dieameisenmaler.myshopify.com^
 ||dm-bauhandel.de^
 ||dtbsajsa.shop^
-||ebikezeit-fahrrad.de^
 ||edelmetalle-web.de^
 ||eg-tradeshop.com^
 ||einstefeg.shop^
@@ -87,7 +76,6 @@
 ||engelhardt-holzhandlung.de^
 ||escobike.shop^
 ||escooterweltt.de^
-||eshop.stonebournea.com^
 ||fb-holz.com^
 ||fbbrennholz.de^
 ||fbforstundbrennholzgmbh.com^
@@ -97,21 +85,16 @@
 ||feuerholzkiste.de^
 ||feuerund-holz.de^
 ||finsiegel.de^
-||fixardo.de^
-||frankefahrrad.de^
 ||frischedec.com^
 ||frischedecke.com^
 ||fumotde.de^
-||fwnkeoyt.shop^
 ||fxtpi.shop^
 ||gaborschuhe.com^
 ||garage-autosteve.com^
 ||garantie2ans.com^
 ||garmica.shop^
-||gartenexperte24.com^
 ||gartenhandel-poltermann.de^
 ||gerardusbraas.com^
-||gfadenoaillac.com^
 ||gluecksgriff-wohnen-salzuflen.de^
 ||glutbar.de^
 ||goia-direkt.de^
@@ -124,7 +107,6 @@
 ||grinmeup.shop^
 ||grocery-awholesale.shop^
 ||grondberg.de^
-||gruenliva.de^
 ||halseband-technik.de^
 ||handyheldenshop.de^
 ||hannoverebikes.de^
@@ -146,17 +128,14 @@
 ||heizoel-classic.com^
 ||heizoel-genial.com^
 ||heizoel-online.com^
-||helvaron.shop^
 ||herzstueckkueche.de^
 ||heudorfer-fahrradladen.de^
 ||hewil-heizung.de^
 ||holz-josh.de^
 ||holz-market.com^
 ||holzcoins.com^
-||holzgluck.de^
 ||holzhandelholzhauer.com^
 ||holzhofgmbh.de^
-||holzliefernexpress.de^
 ||holzpro24.com^
 ||holzverkauf-lfl.shop^
 ||homeneext.shop^
@@ -165,7 +144,6 @@
 ||instore-fashion.de^
 ||ixsdwprg.shop^
 ||jcs-technologies.de^
-||johdorbrennholz.com^
 ||kaffemaschinen.shop^
 ||kahla-official.com^
 ||kaiserstadtcontainergmbh.de^
@@ -179,7 +157,6 @@
 ||kfzdaten24.de^
 ||kickhoodies.de^
 ||kiezstoff.shop^
-||klimaanlageportal.de^
 ||klimatmas.com^
 ||kochmeister.store^
 ||kopfhoererbasis.com^
@@ -199,11 +176,7 @@
 ||magiluxe-store.com^
 ||makerklang.shop^
 ||mannstasc.com^
-||market.ashfielden.com^
-||market.fieldcrofton.com^
 ||market.galeririva.com^
-||market.glenleigha.com^
-||market.stonebournea.com^
 ||marktundmahl.de^
 ||marnau.shop^
 ||maschine1shop.com^
@@ -213,9 +186,7 @@
 ||mimosashop.de^
 ||minibagger360.de^
 ||mirrorlabel.de^
-||mkkrcwss.shop^
 ||mnpozxtv.shop^
-||mobel-wahls.shop^
 ||mobeloutletneheim.shop^
 ||moelders24.de^
 ||moellerbrennholz.de^
@@ -260,12 +231,10 @@
 ||quarvesta.shop^
 ||rad-held.com^
 ||radfit24.com^
-||radmarkt-schaeler.de^
 ||raumnote.de^
 ||rautnerwert-ki.io^
 ||rbotik.shop^
 ||reisholz.de^
-||reynamobel.shop^
 ||riedelweinglaser.de^
 ||rmwpharw.shop^
 ||rogntwxw.shop^
@@ -294,27 +263,22 @@
 ||stg-beratung.de^
 ||stiefelwerkstatt.shop^
 ||store.elvaritaro.com^
-||store.kingslora.com^
 ||store.newset.org^
 ||store.ppdut.net^
-||store.woodgroven.com^
 ||strollerstepbase.com^
 ||stylemarketz.com^
 ||swabytec24.com^
 ||swabytec24.de^
-||taotdzhi.shop^
 ||tawagold.com^
 ||tawagold.store^
 ||tc-germany.com^
 ||teichpoint.live^
 ||telesgo.shop^
 ||thevintagefactory.de^
-||tom-trailer.com^
 ||touchedhome.shop^
 ||tryhgi.shop^
 ||twinlaze.store^
 ||uaxmncug.shop^
-||ufheimwerker-de.com^
 ||ulvenz-ki.io^
 ||uqsjmnnr.shop^
 ||urbanfashia.com^
@@ -328,7 +292,6 @@
 ||vnpsfyme.shop^
 ||vogeler-technik.de^
 ||voltrevier.de^
-||volturexa.de^
 ||vornelaki.com^
 ||vurida.com^
 ||vuubdofp.shop^
@@ -340,7 +303,6 @@
 ||weteextees.com^
 ||whndiisb.shop^
 ||winzerglueck.com^
-||wloka-brennholz.de^
 ||wmuwoebj.shop^
 ||wohnelva.de^
 ||wohnenideenalltag.com^
