@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-11-30 14:05
+! Last modified: 2026-12-01 21:41
 ! Expires: 1 day
-! Entries: 311
+! Entries: 312
 
 ||aio-vita.com^
 ||albuni-24.de^
@@ -202,6 +202,7 @@
 ||netzpunkt.myshopify.com^
 ||newblue-tradingshop.com^
 ||nicoudo.com^
+||nordtiva.de^
 ||nordza.de^
 ||numarver-muenzen.com^
 ||nyftiwnh.shop^
@@ -234,6 +235,7 @@
 ||raumnote.de^
 ||rautnerwert-ki.io^
 ||rbotik.shop^
+||rebocas.de^
 ||reisholz.de^
 ||riedelweinglaser.de^
 ||rmwpharw.shop^
@@ -259,9 +261,9 @@
 ||spiritprofi.com^
 ||srcrqycw.shop^
 ||starkg.de^
-||steflio.com^
 ||stg-beratung.de^
 ||stiefelwerkstatt.shop^
+||store.corvinexo.com^
 ||store.elvaritaro.com^
 ||store.newset.org^
 ||store.ppdut.net^
@@ -275,6 +277,7 @@
 ||teichpoint.live^
 ||telesgo.shop^
 ||thevintagefactory.de^
+||tkmatt.com^
 ||touchedhome.shop^
 ||tryhgi.shop^
 ||twinlaze.store^
@@ -286,7 +289,6 @@
 ||vape-de.de^
 ||varileoutdoors.shop^
 ||variloshop.shop^
-||varzunel.com^
 ||verlinggroup.com^
 ||vetains.shop^
 ||vnpsfyme.shop^
@@ -304,7 +306,6 @@
 ||whndiisb.shop^
 ||winzerglueck.com^
 ||wmuwoebj.shop^
-||wohnelva.de^
 ||wohnenideenalltag.com^
 ||wolle-weinreich-muehlhausen.de^
 ||wooud.de^
