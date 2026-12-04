@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-03 02:47
+! Last modified: 2026-12-04 04:38
 ! Expires: 1 day
 ! Entries: 312
 
@@ -73,6 +73,7 @@
 ||eg-tradeshop.com^
 ||einstefeg.shop^
 ||elektrocenters.de^
+||energiehofvahle.de^
 ||engelhardt-holzhandlung.de^
 ||escobike.shop^
 ||escooterweltt.de^
@@ -88,6 +89,7 @@
 ||frischedec.com^
 ||frischedecke.com^
 ||fumotde.de^
+||funda-mosemann.de^
 ||fxtpi.shop^
 ||gaborschuhe.com^
 ||garage-autosteve.com^
@@ -167,10 +169,10 @@
 ||lanigo.de^
 ||lanyera.com^
 ||leagpellts.de^
-||legnaepellet24.it^
 ||leisewind.com^
 ||lidlrabatt.com^
 ||lkwpetru-shop.com^
+||luxwaynordic.de^
 ||machinery-technologyeuropeltd.de^
 ||madegsly.com^
 ||magiluxe-store.com^
@@ -178,13 +180,9 @@
 ||mannstasc.com^
 ||market.galeririva.com^
 ||marktundmahl.de^
-||marnau.shop^
-||maschine1shop.com^
 ||maxtono.de^
 ||meineebike.shop^
 ||mikarose.shop^
-||mimosashop.de^
-||minibagger360.de^
 ||mirrorlabel.de^
 ||mnpozxtv.shop^
 ||mobeloutletneheim.shop^
@@ -195,7 +193,6 @@
 ||msw-handel.de^
 ||mynhusnc.shop^
 ||mytelhandys.de^
-||nagelein-handel.com^
 ||ndb-shop.com^
 ||neology-stripe.de^
 ||netzpro.shop^
@@ -218,9 +215,9 @@
 ||pbici.com^
 ||pellet-werk.com^
 ||pelletkontor.de^
+||pelletmarkts.de^
 ||pellets-anhanger-premium.de^
 ||pepestiershop.com^
-||peptide-shop.org^
 ||philoro-de.to^
 ||philoro.online^
 ||portanol.shop^
@@ -230,12 +227,14 @@
 ||purekaffee.com^
 ||qpgkzptk.shop^
 ||quarvesta.shop^
+||ra-hartmann.org^
 ||rad-held.com^
 ||radfit24.com^
 ||raumnote.de^
 ||rautnerwert-ki.io^
 ||rbotik.shop^
 ||rebocas.de^
+||rebocas.shop^
 ||reisholz.de^
 ||riedelweinglaser.de^
 ||rmwpharw.shop^
@@ -245,15 +244,12 @@
 ||rudolphmaschine.de^
 ||saia-maschinen.com^
 ||saspromordi.com^
-||sasstone.com^
 ||scandiwarm.com^
 ||scarmoda.com^
 ||schmitz-bio-ol.de^
 ||schuhe.live^
-||scs-elektro.de^
 ||servicehanschen-kg.com^
 ||sicama.eu^
-||sissoko-keita.com^
 ||skiwaxcare.com^
 ||slktggph.shop^
 ||smarthos.de^
@@ -297,10 +293,13 @@
 ||vornelaki.com^
 ||vurida.com^
 ||vuubdofp.shop^
+||waldflamma.com^
 ||waschmaschinenanschluss.hamburg^
+||watch-zorlu.de^
 ||weinlandhub.com^
 ||weldora.de^
 ||werkelio.de^
+||werksrader24.de^
 ||werksraeder-24.de^
 ||weteextees.com^
 ||whndiisb.shop^
@@ -308,6 +307,7 @@
 ||wmuwoebj.shop^
 ||wohnenideenalltag.com^
 ||wolle-weinreich-muehlhausen.de^
+||woodhouse-betrieb-de.com^
 ||wooud.de^
 ||workco.de^
 ||xo-solution.fr^
