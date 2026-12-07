@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-06 12:17
+! Last modified: 2026-12-07 13:55
 ! Expires: 1 day
-! Entries: 314
+! Entries: 315
 
 ||ai-connect.ai^
 ||aio-vita.com^
@@ -78,6 +78,7 @@
 ||elektrocenters.de^
 ||energiehofvahle.de^
 ||engelhardt-holzhandlung.de^
+||escobike.shop^
 ||escooterweltt.de^
 ||fb-holz.com^
 ||fbbrennholz.de^
