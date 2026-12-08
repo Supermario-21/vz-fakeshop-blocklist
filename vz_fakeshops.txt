@@ -2,19 +2,19 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-07 13:55
+! Last modified: 2026-12-08 14:43
 ! Expires: 1 day
-! Entries: 315
+! Entries: 317
 
 ||ai-connect.ai^
 ||aio-vita.com^
 ||albuni-24.de^
-||allergocover.care^
 ||ancientcoinjournal.com^
 ||arueci.com^
 ||atheim.de^
 ||auktionshaus-reichmann.de^
 ||auraverely.com^
+||ausdemhaeuschen-garbsen.de^
 ||avelofahrrad.de^
 ||aznshdxc.shop^
 ||b-chauffage.de^
@@ -24,7 +24,6 @@
 ||beliebteapotheken.com^
 ||bellaro-store.de^
 ||berger-brennstoffe.com^
-||bergmann-outdoor.com^
 ||berkklan.myshopify.com^
 ||bgmbgroupe.com^
 ||bhsbrennholzservicegmbh.de^
@@ -37,18 +36,16 @@
 ||bravoonex.shop^
 ||brennholz-kammer.de^
 ||brennholzangebot.com^
+||brennholzdesign-hendungen.de^
 ||brennholzhandelgerhold.com^
 ||brennholzmuscheid.com^
-||brennholzprofipretzl.de^
 ||brennholztuehandel.de^
 ||brennholzullrich.com^
 ||brennstoffe-kappus.com^
 ||brettspielmeister.shop^
 ||btrgservices.com^
 ||bubelles.com^
-||buchlaterne.de^
 ||campinglagea.com^
-||campusfahrradergmbh.de^
 ||casualtry.de^
 ||cemira.shop^
 ||centraltradingshop.com^
@@ -61,25 +58,22 @@
 ||cosmictower.ch^
 ||cowboy-brothers.de^
 ||cravhaus.myshopify.com^
-||daily-outfit.de^
 ||dankers-containers.de^
 ||dc-versand.de^
 ||de-leipzig.de^
 ||de.plantiter.shop^
 ||delvaxor.shop^
 ||denuppad.com^
-||dieameisenmaler.com^
 ||dm-bauhandel.de^
 ||dtbsajsa.shop^
 ||edelmetalle-web.de^
 ||edlightberlin.de^
-||eg-tradeshop.com^
 ||einstefeg.shop^
 ||elektrocenters.de^
 ||energiehofvahle.de^
 ||engelhardt-holzhandlung.de^
-||escobike.shop^
 ||escooterweltt.de^
+||export24-shop.de^
 ||fb-holz.com^
 ||fbbrennholz.de^
 ||fbforstundbrennholzgmbh.com^
@@ -151,11 +145,13 @@
 ||kaminexpertstore.com^
 ||kaminholz-wohnort.com^
 ||kaminholzhalstenbekgmbh.com^
+||kaminholzliebe.com^
 ||kanzlei-owl.com^
 ||kartensammlungen.com^
 ||kfzdaten24.de^
 ||kickhoodies.de^
 ||kiezstoff.shop^
+||kleinaberfein-jessi.de^
 ||klimatmas.com^
 ||kochmeister.store^
 ||kopfhoererbasis.com^
@@ -230,6 +226,7 @@
 ||purekaffee.com^
 ||qpgkzptk.shop^
 ||ra-hartmann.org^
+||rabbce.com^
 ||rad-held.com^
 ||radfit24.com^
 ||raumnote.de^
@@ -250,8 +247,10 @@
 ||scarmoda.com^
 ||schnurrbande.shop^
 ||schuhe.live^
+||selfsurprise-bremen.de^
 ||servicehanschen-kg.com^
 ||sicama.eu^
+||sistersfashionstyle.de^
 ||skiwaxcare.com^
 ||slktggph.shop^
 ||smarthos.de^
@@ -276,6 +275,7 @@
 ||telesgo.shop^
 ||thevintagefactory.de^
 ||tkmatt.com^
+||torivano.shop^
 ||touchedhome.shop^
 ||tryhgi.shop^
 ||twinlaze.store^
@@ -284,10 +284,12 @@
 ||uqsjmnnr.shop^
 ||urbanfashia.com^
 ||vanessamaishop.de^
+||vanessas-kreativstueble.de^
 ||varileoutdoors.shop^
 ||variloshop.shop^
 ||verlinggroup.com^
 ||vetains.shop^
+||villawuffgmbh.com^
 ||vitus-hamburg.de^
 ||vnpsfyme.shop^
 ||voltrevier.de^
