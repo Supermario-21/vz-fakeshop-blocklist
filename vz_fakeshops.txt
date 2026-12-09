@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-08 14:43
+! Last modified: 2026-12-09 17:06
 ! Expires: 1 day
-! Entries: 317
+! Entries: 319
 
 ||ai-connect.ai^
 ||aio-vita.com^
@@ -15,7 +15,9 @@
 ||auktionshaus-reichmann.de^
 ||auraverely.com^
 ||ausdemhaeuschen-garbsen.de^
+||autohn.de^
 ||avelofahrrad.de^
+||avitus-partners.de^
 ||aznshdxc.shop^
 ||b-chauffage.de^
 ||balkonstrim.com^
@@ -34,6 +36,7 @@
 ||boatpumpzone.com^
 ||bonprixmode.com^
 ||bravoonex.shop^
+||bremfeldkredit-kredit.de^
 ||brennholz-kammer.de^
 ||brennholzangebot.com^
 ||brennholzdesign-hendungen.de^
@@ -55,7 +58,6 @@
 ||cjuuri.shop^
 ||cmnixogb.shop^
 ||comfyclogs.store^
-||cosmictower.ch^
 ||cowboy-brothers.de^
 ||cravhaus.myshopify.com^
 ||dankers-containers.de^
@@ -147,6 +149,7 @@
 ||kaminholzhalstenbekgmbh.com^
 ||kaminholzliebe.com^
 ||kanzlei-owl.com^
+||kanzlei-rinke.net^
 ||kartensammlungen.com^
 ||kfzdaten24.de^
 ||kickhoodies.de^
@@ -216,7 +219,6 @@
 ||pelloggmbh.de^
 ||pepestiershop.com^
 ||philoro-de.to^
-||philoro.online^
 ||portanol.shop^
 ||presta-bois.com^
 ||print-1.com^
