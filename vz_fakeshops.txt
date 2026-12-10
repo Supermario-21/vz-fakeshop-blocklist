@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-09 17:06
+! Last modified: 2026-12-10 18:39
 ! Expires: 1 day
-! Entries: 319
+! Entries: 320
 
 ||ai-connect.ai^
 ||aio-vita.com^
@@ -28,25 +28,19 @@
 ||berger-brennstoffe.com^
 ||berkklan.myshopify.com^
 ||bgmbgroupe.com^
-||bhsbrennholzservicegmbh.de^
 ||bikeservice-store.com^
 ||bikestock-shop.de^
 ||biokontor.shop^
 ||bk-versand.de^
 ||boatpumpzone.com^
-||bonprixmode.com^
 ||bravoonex.shop^
 ||bremfeldkredit-kredit.de^
 ||brennholz-kammer.de^
 ||brennholzangebot.com^
 ||brennholzdesign-hendungen.de^
 ||brennholzhandelgerhold.com^
-||brennholzmuscheid.com^
-||brennholztuehandel.de^
 ||brennholzullrich.com^
-||brennstoffe-kappus.com^
 ||brettspielmeister.shop^
-||btrgservices.com^
 ||bubelles.com^
 ||campinglagea.com^
 ||casualtry.de^
@@ -66,6 +60,7 @@
 ||de.plantiter.shop^
 ||delvaxor.shop^
 ||denuppad.com^
+||dethleffsen-brennholz.com^
 ||dm-bauhandel.de^
 ||dtbsajsa.shop^
 ||edelmetalle-web.de^
@@ -81,6 +76,7 @@
 ||fbforstundbrennholzgmbh.com^
 ||ferreira-container.com^
 ||feuer-und-holz.store^
+||feuerholz-sauerland.com^
 ||feuerholzkiste.de^
 ||forstbetrieb-rau.de^
 ||franke-kaufhaus.de^
@@ -123,6 +119,7 @@
 ||heizoel-classic.com^
 ||heizoel-flink.de^
 ||heizoel-genial.com^
+||heizoel-klassisch.com^
 ||heizoel-online.com^
 ||herzstueckkueche.de^
 ||heudorfer-fahrradladen.de^
@@ -130,6 +127,7 @@
 ||holz-josh.de^
 ||holz-market.com^
 ||holzcoins.com^
+||holzfeuerjosefus.de^
 ||holzhandelholzhauer.com^
 ||holzhofgmbh.de^
 ||holzpro24.com^
@@ -140,6 +138,7 @@
 ||instore-fashion.de^
 ||ixsdwprg.shop^
 ||jcs-technologies.de^
+||jenrich-holz.de^
 ||joreniva.com^
 ||kaffemaschinen.shop^
 ||kahla-official.com^
@@ -148,7 +147,6 @@
 ||kaminholz-wohnort.com^
 ||kaminholzhalstenbekgmbh.com^
 ||kaminholzliebe.com^
-||kanzlei-owl.com^
 ||kanzlei-rinke.net^
 ||kartensammlungen.com^
 ||kfzdaten24.de^
@@ -156,6 +154,7 @@
 ||kiezstoff.shop^
 ||kleinaberfein-jessi.de^
 ||klimatmas.com^
+||knuth-architektur.de^
 ||kochmeister.store^
 ||kopfhoererbasis.com^
 ||krovian.shop^
@@ -194,6 +193,7 @@
 ||mynhusnc.shop^
 ||mytelhandys.de^
 ||ndb-shop.com^
+||neoteq-one.com^
 ||netzpro.shop^
 ||netzpunkt.myshopify.com^
 ||newblue-tradingshop.com^
@@ -218,7 +218,6 @@
 ||pellets-anhanger-premium.de^
 ||pelloggmbh.de^
 ||pepestiershop.com^
-||philoro-de.to^
 ||portanol.shop^
 ||presta-bois.com^
 ||print-1.com^
@@ -237,7 +236,6 @@
 ||rebocas.de^
 ||rebocas.shop^
 ||reisholz.de^
-||riedelweinglaser.de^
 ||rogntwxw.shop^
 ||rollopark.com^
 ||rostock-scooter.de^
@@ -250,13 +248,16 @@
 ||schnurrbande.shop^
 ||schuhe.live^
 ||selfsurprise-bremen.de^
-||servicehanschen-kg.com^
+||shedrow.myshopify.com^
+||shop.brennholzhartig.de^
+||shopmaniacs-store.myshopify.com^
 ||sicama.eu^
 ||sistersfashionstyle.de^
 ||skiwaxcare.com^
 ||slktggph.shop^
 ||smarthos.de^
 ||soniferaheim.de^
+||sousaltd.de^
 ||spiritprofi.com^
 ||srcrqycw.shop^
 ||stahlprofi24.com^
@@ -307,7 +308,6 @@
 ||werkelio.de^
 ||werksrader24.de^
 ||werksraeder-24.de^
-||weteextees.com^
 ||whndiisb.shop^
 ||winzerglueck.com^
 ||wolle-weinreich-muehlhausen.de^
@@ -324,4 +324,5 @@
 ||znvzhsbw.shop^
 ||zovrilo.com^
 ||zubehorizon.de^
+||zupro-handel.de^
 ||zvelonium.de^
