@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-10 18:39
+! Last modified: 2026-12-11 19:54
 ! Expires: 1 day
 ! Entries: 320
 
@@ -13,7 +13,6 @@
 ||arueci.com^
 ||atheim.de^
 ||auktionshaus-reichmann.de^
-||auraverely.com^
 ||ausdemhaeuschen-garbsen.de^
 ||autohn.de^
 ||avelofahrrad.de^
@@ -78,6 +77,7 @@
 ||feuer-und-holz.store^
 ||feuerholz-sauerland.com^
 ||feuerholzkiste.de^
+||filstal-forst-ug.com^
 ||forstbetrieb-rau.de^
 ||franke-kaufhaus.de^
 ||frischedec.com^
