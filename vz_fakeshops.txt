@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-11 19:54
+! Last modified: 2026-12-12 18:39
 ! Expires: 1 day
 ! Entries: 320
 
@@ -53,6 +53,7 @@
 ||comfyclogs.store^
 ||cowboy-brothers.de^
 ||cravhaus.myshopify.com^
+||crimelawyer.de^
 ||dankers-containers.de^
 ||dc-versand.de^
 ||de-leipzig.de^
@@ -68,6 +69,7 @@
 ||elektrocenters.de^
 ||energiehofvahle.de^
 ||engelhardt-holzhandlung.de^
+||ergokinder.de^
 ||escooterweltt.de^
 ||export24-shop.de^
 ||fb-holz.com^
@@ -90,6 +92,7 @@
 ||garantie2ans.com^
 ||garmica.shop^
 ||gartenhandel-poltermann.de^
+||getfuelback.de^
 ||gluecksgriff-wohnen-salzuflen.de^
 ||glutbar.de^
 ||goia-direkt.de^
@@ -238,6 +241,7 @@
 ||reisholz.de^
 ||rogntwxw.shop^
 ||rollopark.com^
+||rosenauer-recht.de^
 ||rostock-scooter.de^
 ||rudolphmaschine.de^
 ||sagewerkdumler.com^
@@ -282,7 +286,6 @@
 ||touchedhome.shop^
 ||tryhgi.shop^
 ||twinlaze.store^
-||uaxmncug.shop^
 ||ulvenz-ki.io^
 ||uqsjmnnr.shop^
 ||urbanfashia.com^
@@ -294,7 +297,6 @@
 ||vetains.shop^
 ||villawuffgmbh.com^
 ||vitus-hamburg.de^
-||vnpsfyme.shop^
 ||voltrevier.de^
 ||voltuva.de^
 ||vornelaki.com^
@@ -304,7 +306,6 @@
 ||waschmaschinenanschluss.hamburg^
 ||watch-zorlu.de^
 ||weinlandhub.com^
-||weldora.de^
 ||werkelio.de^
 ||werksrader24.de^
 ||werksraeder-24.de^
@@ -321,7 +322,6 @@
 ||zauberbeam.de^
 ||zenpa.shop^
 ||zeraphino.com^
-||znvzhsbw.shop^
 ||zovrilo.com^
 ||zubehorizon.de^
 ||zupro-handel.de^
