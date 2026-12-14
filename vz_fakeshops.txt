@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-13 18:06
+! Last modified: 2026-12-14 19:46
 ! Expires: 1 day
 ! Entries: 320
 
@@ -238,7 +238,6 @@
 ||rbotik.shop^
 ||rebocas.de^
 ||rebocas.shop^
-||reisholz.de^
 ||rogntwxw.shop^
 ||rollopark.com^
 ||rosenauer-recht.de^
@@ -286,6 +285,7 @@
 ||touchedhome.shop^
 ||tryhgi.shop^
 ||twinlaze.store^
+||uaxmncug.shop^
 ||ulvenz-ki.io^
 ||uqsjmnnr.shop^
 ||urbanfashia.com^
