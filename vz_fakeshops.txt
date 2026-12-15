@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-14 19:46
+! Last modified: 2026-12-15 23:32
 ! Expires: 1 day
-! Entries: 320
+! Entries: 321
 
 ||ai-connect.ai^
 ||aio-vita.com^
@@ -66,6 +66,7 @@
 ||edelmetalle-web.de^
 ||edlightberlin.de^
 ||einstefeg.shop^
+||electronics-meichelbock.com^
 ||elektrocenters.de^
 ||energiehofvahle.de^
 ||engelhardt-holzhandlung.de^
@@ -80,6 +81,7 @@
 ||feuerholz-sauerland.com^
 ||feuerholzkiste.de^
 ||filstal-forst-ug.com^
+||flmarkt.de^
 ||forstbetrieb-rau.de^
 ||franke-kaufhaus.de^
 ||frischedec.com^
@@ -170,6 +172,7 @@
 ||laserie50.com^
 ||leagpellts.de^
 ||leisewind.com^
+||leydan.nl^
 ||lidlrabatt.com^
 ||lkwpetru-shop.com^
 ||luxwaynordic.de^
@@ -233,7 +236,6 @@
 ||rabbce.com^
 ||rad-held.com^
 ||radfit24.com^
-||raumnote.de^
 ||rautnerwert-ki.io^
 ||rbotik.shop^
 ||rebocas.de^
@@ -241,8 +243,8 @@
 ||rogntwxw.shop^
 ||rollopark.com^
 ||rosenauer-recht.de^
-||rostock-scooter.de^
 ||rudolphmaschine.de^
+||saarbiber-brennholz.com^
 ||sagewerkdumler.com^
 ||saia-maschinen.com^
 ||saspromordi.com^
@@ -268,7 +270,6 @@
 ||stg-beratung.de^
 ||stiefelwerkstatt.shop^
 ||store.corvinexo.com^
-||store.elvaritaro.com^
 ||store.newset.org^
 ||store.ppdut.net^
 ||strollerstepbase.com^
@@ -279,13 +280,11 @@
 ||tawagold.store^
 ||teichpoint.live^
 ||telesgo.shop^
-||thevintagefactory.de^
 ||tkmatt.com^
 ||torivano.shop^
 ||touchedhome.shop^
 ||tryhgi.shop^
 ||twinlaze.store^
-||uaxmncug.shop^
 ||ulvenz-ki.io^
 ||uqsjmnnr.shop^
 ||urbanfashia.com^
@@ -296,6 +295,7 @@
 ||verlinggroup.com^
 ||vetains.shop^
 ||villawuffgmbh.com^
+||viondeck.de^
 ||vitus-hamburg.de^
 ||voltrevier.de^
 ||voltuva.de^
@@ -311,6 +311,7 @@
 ||werksraeder-24.de^
 ||whndiisb.shop^
 ||winzerglueck.com^
+||wolfgang-amadeus-apotheke-muenchen.de^
 ||wolle-weinreich-muehlhausen.de^
 ||wollewerk.com^
 ||woodhouse-betrieb-de.com^
