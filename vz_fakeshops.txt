@@ -2,13 +2,15 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-15 23:32
+! Last modified: 2026-12-16 14:40
 ! Expires: 1 day
 ! Entries: 321
 
+||1tab.de^
 ||ai-connect.ai^
 ||aio-vita.com^
 ||albuni-24.de^
+||allbaushop.com^
 ||ancientcoinjournal.com^
 ||arueci.com^
 ||atheim.de^
@@ -63,6 +65,7 @@
 ||dethleffsen-brennholz.com^
 ||dm-bauhandel.de^
 ||dtbsajsa.shop^
+||edelmetalle-mond.de^
 ||edelmetalle-web.de^
 ||edlightberlin.de^
 ||einstefeg.shop^
@@ -94,6 +97,7 @@
 ||garantie2ans.com^
 ||garmica.shop^
 ||gartenhandel-poltermann.de^
+||gartenvero.myshopify.com^
 ||getfuelback.de^
 ||gluecksgriff-wohnen-salzuflen.de^
 ||glutbar.de^
@@ -147,6 +151,7 @@
 ||joreniva.com^
 ||kaffemaschinen.shop^
 ||kahla-official.com^
+||kahlade.com^
 ||kaiserstadtcontainergmbh.de^
 ||kaminexpertstore.com^
 ||kaminholz-wohnort.com^
@@ -184,20 +189,19 @@
 ||marktundmahl.de^
 ||matratzeca.com^
 ||maxtono.de^
+||mbizsgfm.shop^
 ||mc-werkzeuge-ug.com^
 ||meineebike.shop^
 ||meloni2.com^
 ||mikarose.shop^
 ||mirrorlabel.de^
 ||mnpozxtv.shop^
-||mobeloutletneheim.shop^
 ||moelders24.de^
 ||moellerbrennholz.de^
 ||morgenwarme.de^
 ||msihandelgmbh.de^
 ||msw-handel.de^
 ||mynhusnc.shop^
-||mytelhandys.de^
 ||ndb-shop.com^
 ||neoteq-one.com^
 ||netzpro.shop^
@@ -205,7 +209,6 @@
 ||newblue-tradingshop.com^
 ||nicoudo.com^
 ||nordtiva.de^
-||nordza.de^
 ||numarver-muenzen.com^
 ||nyftiwnh.shop^
 ||oekoranch.de^
@@ -221,16 +224,11 @@
 ||pbici.com^
 ||pellet-werk.com^
 ||pelletmarkts.de^
-||pellets-anhanger-premium.de^
 ||pelloggmbh.de^
-||pepestiershop.com^
 ||portanol.shop^
 ||presta-bois.com^
 ||print-1.com^
 ||proconfort-sas.com^
-||pucaage.com^
-||puppeace.de^
-||purekaffee.com^
 ||qpgkzptk.shop^
 ||ra-hartmann.org^
 ||rabbce.com^
@@ -283,6 +281,7 @@
 ||tkmatt.com^
 ||torivano.shop^
 ||touchedhome.shop^
+||tqkfdmzj.shop^
 ||tryhgi.shop^
 ||twinlaze.store^
 ||ulvenz-ki.io^
@@ -323,6 +322,7 @@
 ||zauberbeam.de^
 ||zenpa.shop^
 ||zeraphino.com^
+||zmppt.com^
 ||zovrilo.com^
 ||zubehorizon.de^
 ||zupro-handel.de^
