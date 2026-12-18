@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-17 10:13
+! Last modified: 2026-12-18 09:54
 ! Expires: 1 day
 ! Entries: 320
 
@@ -143,7 +143,6 @@
 ||holzhofgmbh.de^
 ||holzpro24.com^
 ||holzverkauf-lfl.shop^
-||homeneext.shop^
 ||ihrbrennholz.com^
 ||instore-fashion.de^
 ||ixsdwprg.shop^
@@ -191,7 +190,6 @@
 ||mbizsgfm.shop^
 ||mc-werkzeuge-ug.com^
 ||meineebike.shop^
-||meloni2.com^
 ||mikarose.shop^
 ||moelders24.de^
 ||moellerbrennholz.de^
@@ -203,6 +201,7 @@
 ||neoteq-one.com^
 ||netzpro.shop^
 ||netzpunkt.myshopify.com^
+||netzwerkdirekt.de^
 ||newblue-tradingshop.com^
 ||nicoudo.com^
 ||nordtiva.de^
@@ -227,6 +226,7 @@
 ||presta-bois.com^
 ||print-1.com^
 ||proconfort-sas.com^
+||purekaffee.com^
 ||qpgkzptk.shop^
 ||ra-hartmann.org^
 ||rabbce.com^
