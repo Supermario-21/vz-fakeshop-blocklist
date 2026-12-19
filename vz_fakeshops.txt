@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-18 09:54
+! Last modified: 2026-12-19 09:29
 ! Expires: 1 day
-! Entries: 320
+! Entries: 321
 
 ||1tab.de^
 ||ai-connect.ai^
@@ -28,7 +28,6 @@
 ||beliebteapotheken.com^
 ||bellaro-store.de^
 ||berger-brennstoffe.com^
-||berkklan.myshopify.com^
 ||bgmbgroupe.com^
 ||bikeservice-store.com^
 ||bikestock-shop.de^
@@ -37,7 +36,6 @@
 ||boatpumpzone.com^
 ||bravoonex.shop^
 ||bremfeldkredit-kredit.de^
-||brennholz-kammer.de^
 ||brennholzangebot.com^
 ||brennholzdesign-hendungen.de^
 ||brennholzhandelgerhold.com^
@@ -47,10 +45,12 @@
 ||campinglagea.com^
 ||casualtry.de^
 ||cemira.shop^
+||cemmotoculture.fr^
 ||centraltradingshop.com^
 ||cf-handelsshop.com^
 ||cgholzhandel.de^
 ||charentesalliance.com^
+||chiemgaupellets.com^
 ||cjuuri.shop^
 ||cmnixogb.shop^
 ||comfyclogs.store^
@@ -96,16 +96,14 @@
 ||gamefusioners.com^
 ||garage-autosteve.com^
 ||garantie2ans.com^
-||garmica.shop^
 ||gartenhandel-poltermann.de^
 ||gartenvero.myshopify.com^
 ||getfuelback.de^
 ||gluecksgriff-wohnen-salzuflen.de^
 ||glutbar.de^
-||goia-direkt.de^
 ||gold-outlet24.com^
 ||goldtanne.de^
-||golfnavi.shop^
+||goldverkauf-edel.de^
 ||grainpathlab.eu.cc^
 ||grillhausug.com^
 ||grinmeup.shop^
@@ -119,7 +117,6 @@
 ||hausandwerk.com^
 ||hausaura.de^
 ||haushaltswarendiscount.shop^
-||hausora.shop^
 ||hauspellets.de^
 ||hauusmarkt.myshopify.com^
 ||havlo.de^
@@ -136,7 +133,6 @@
 ||heudorfer-fahrradladen.de^
 ||hewil-heizung.de^
 ||holz-josh.de^
-||holz-market.com^
 ||holzcoins.com^
 ||holzfeuerjosefus.de^
 ||holzhandelholzhauer.com^
@@ -161,11 +157,14 @@
 ||kfzdaten24.de^
 ||kickhoodies.de^
 ||kiezstoff.shop^
+||kinzel-versand.de^
+||klein-brennstoffe.com^
 ||kleinaberfein-jessi.de^
 ||klimatmas.com^
 ||knuth-architektur.de^
 ||kochmeister.store^
 ||kopfhoererbasis.com^
+||krauel-vertrieb.shop^
 ||kristallwald.business^
 ||krovian.shop^
 ||kuk-kaffee.de^
@@ -221,6 +220,7 @@
 ||pbici.com^
 ||pellet-werk.com^
 ||pelletmarkts.de^
+||pellets-gmbh24.de^
 ||pelloggmbh.de^
 ||portanol.shop^
 ||presta-bois.com^
@@ -280,6 +280,7 @@
 ||torivano.shop^
 ||touchedhome.shop^
 ||tqkfdmzj.shop^
+||trelvosyssarl.com^
 ||tryhgi.shop^
 ||twinlaze.store^
 ||ulvenz-ki.io^
