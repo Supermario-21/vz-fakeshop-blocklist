@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-22 10:33
+! Last modified: 2026-12-23 10:34
 ! Expires: 1 day
 ! Entries: 322
 
@@ -28,7 +28,6 @@
 ||beliebteapotheken.com^
 ||bellaro-store.de^
 ||berger-brennstoffe.com^
-||bgmbgroupe.com^
 ||bikeservice-store.com^
 ||bikestock-shop.de^
 ||biokontor.shop^
@@ -161,6 +160,7 @@
 ||kickhoodies.de^
 ||kiezstoff.shop^
 ||kinzel-versand.de^
+||kleiderschatz.com^
 ||klein-brennstoffe.com^
 ||kleinaberfein-jessi.de^
 ||klimatmas.com^
@@ -251,7 +251,6 @@
 ||scandiwarm.com^
 ||scarmoda.com^
 ||schnurrbande.shop^
-||schuhe.live^
 ||selfsurprise-bremen.de^
 ||shedrow.myshopify.com^
 ||shop.brennholzhartig.de^
@@ -268,17 +267,18 @@
 ||stahlprofi24.com^
 ||starkg.de^
 ||stg-beratung.de^
-||stiefelwerkstatt.shop^
 ||store.corvinexo.com^
 ||store.newset.org^
 ||store.ppdut.net^
 ||strollerstepbase.com^
+||sturmius-dehm-brennholz.de^
 ||stylemarketz.com^
 ||swabytec24.com^
 ||swabytec24.de^
 ||tawagold.com^
 ||tawagold.store^
 ||telesgo.shop^
+||thio-store.com^
 ||tkmatt.com^
 ||torivano.shop^
 ||touchedhome.shop^
@@ -286,6 +286,7 @@
 ||trelvosyssarl.com^
 ||tryhgi.shop^
 ||twinlaze.store^
+||uhland-tools.com^
 ||ulvenz-ki.io^
 ||uqsjmnnr.shop^
 ||urbanfashia.com^
@@ -321,7 +322,6 @@
 ||ykuutlgc.shop^
 ||zalurexen.com^
 ||zauberbeam.de^
-||zenpa.shop^
 ||zeraphino.com^
 ||zmppt.com^
 ||zovrilo.com^
