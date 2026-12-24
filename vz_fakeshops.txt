@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-23 10:34
+! Last modified: 2026-12-24 10:45
 ! Expires: 1 day
 ! Entries: 322
 
@@ -78,6 +78,7 @@
 ||ergokinder.de^
 ||escooterweltt.de^
 ||export24-shop.de^
+||fagusshop.com^
 ||fb-holz.com^
 ||fbbrennholz.de^
 ||fbforstundbrennholzgmbh.com^
@@ -150,8 +151,10 @@
 ||kaffemaschinen.shop^
 ||kahla-official.com^
 ||kahlade.com^
+||kaiser-dresden.com^
 ||kaminexpertstore.com^
 ||kaminholz-wohnort.com^
+||kaminholzfritz.eu^
 ||kaminholzhalstenbekgmbh.com^
 ||kaminholzliebe.com^
 ||kanzlei-rinke.net^
@@ -166,6 +169,7 @@
 ||klimatmas.com^
 ||knuth-architektur.de^
 ||kochmeister.store^
+||koncepta-shop.live^
 ||kopfhoererbasis.com^
 ||krauel-vertrieb.shop^
 ||kristallwald.business^
@@ -176,7 +180,6 @@
 ||lanigo.de^
 ||lanyera.com^
 ||laserie50.com^
-||leagpellts.de^
 ||leisewind.com^
 ||leydan.nl^
 ||lidlrabatt.com^
@@ -188,7 +191,6 @@
 ||market.galeririva.com^
 ||marktundmahl.de^
 ||matratzeca.com^
-||maxtono.de^
 ||mbizsgfm.shop^
 ||mc-werkzeuge-ug.com^
 ||meineebike.shop^
@@ -199,7 +201,6 @@
 ||msihandelgmbh.de^
 ||msw-handel.de^
 ||mynhusnc.shop^
-||ndb-shop.com^
 ||neoteq-one.com^
 ||netorial.fr^
 ||netzpro.shop^
@@ -208,12 +209,12 @@
 ||newblue-tradingshop.com^
 ||nicoudo.com^
 ||nordtiva.de^
+||novitario.com^
 ||numarver-muenzen.com^
 ||nyftiwnh.shop^
 ||oekoranch.de^
 ||oel-check.com^
 ||ohnerezept.eu^
-||oko-heizung.de^
 ||okobrennstoffeforstergmbh.com^
 ||online-homeshop.de^
 ||onlinehomeshop.com^
@@ -226,7 +227,6 @@
 ||pelletmarkts.de^
 ||pellets-gmbh24.de^
 ||pelloggmbh.de^
-||portanol.shop^
 ||presta-bois.com^
 ||print-1.com^
 ||proconfort-sas.com^
@@ -240,9 +240,11 @@
 ||rbotik.shop^
 ||rebocas.de^
 ||rebocas.shop^
+||riimtex.com^
 ||rogntwxw.shop^
 ||rollopark.com^
 ||rosenauer-recht.de^
+||ru-hix.shop^
 ||rudolphmaschine.de^
 ||saarbiber-brennholz.com^
 ||sagewerkdumler.com^
@@ -254,11 +256,9 @@
 ||selfsurprise-bremen.de^
 ||shedrow.myshopify.com^
 ||shop.brennholzhartig.de^
-||shopmaniacs-store.myshopify.com^
 ||sicama.eu^
 ||sistersfashionstyle.de^
 ||skiwaxcare.com^
-||slktggph.shop^
 ||smarthos.de^
 ||soniferaheim.de^
 ||sousaltd.de^
@@ -302,11 +302,11 @@
 ||voltuva.de^
 ||vornelaki.com^
 ||vurida.com^
-||vuubdofp.shop^
 ||waldflamma.com^
 ||warmeholz.com^
 ||waschmaschinenanschluss.hamburg^
 ||watch-zorlu.de^
+||wellness-kabinen.de^
 ||werkelio.de^
 ||werksrader24.de^
 ||werksraeder-24.de^
