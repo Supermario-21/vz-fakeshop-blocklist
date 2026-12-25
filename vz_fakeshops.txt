@@ -2,9 +2,9 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-24 10:45
+! Last modified: 2026-12-25 10:53
 ! Expires: 1 day
-! Entries: 322
+! Entries: 321
 
 ||1tab.de^
 ||ai-connect.ai^
@@ -178,7 +178,6 @@
 ||kullerpfote.store^
 ||kuzvdlc.com^
 ||lanigo.de^
-||lanyera.com^
 ||laserie50.com^
 ||leisewind.com^
 ||leydan.nl^
