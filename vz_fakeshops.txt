@@ -2,7 +2,7 @@
 ! Title: VZ Fakeshop-Finder Blocklist
 ! Description: Fakeshop-Warnungen der Verbraucherzentrale
 ! Homepage: https://warnung.fakeshop-finder.de/
-! Last modified: 2026-12-29 11:24
+! Last modified: 2026-12-30 10:59
 ! Expires: 1 day
 ! Entries: 322
 
